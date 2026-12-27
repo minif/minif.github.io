@@ -1,6 +1,6 @@
 ---
 layout: minif-blog
-published: false
+published: true
 title:  "Birthday Cakes - llms and software scenes"
 categories: other
 tags: other
